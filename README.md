@@ -20,6 +20,7 @@ python deploy_zabbix_agent.py -s <起始IP> -e <结束IP> -u <用户名> --passw
 
 - Python 3.x
 - paramiko (用于SSH连接)
+- PsExec (用于Windows远程执行)
 
 ## 注意事项
 

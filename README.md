@@ -1,6 +1,6 @@
 # Zabbix Agent 自动部署工具
 
-这个工具可以自动部署Zabbix Agent到Linux和Windows服务器。
+这个工具可以自动部署Zabbix Agent到Linux服务器。
 
 ## 功能特点
 
